@@ -9,3 +9,7 @@ Live site: https://yourcalendermk.netlify.app
 - `maps/`: map images
 
 It's a static site with no build step, deployed to Netlify as is.
+
+## personal-2027/
+
+رزنامتي ٢٠٢٧: a separate personal 2027 calendar (installable, works offline). Tasks and notes are stored on the device only, never sent anywhere. It has its own Netlify project; deploy the `personal-2027` folder as is, not the repository root. When changing files, bump the cache name in `personal-2027/sw.js`.
